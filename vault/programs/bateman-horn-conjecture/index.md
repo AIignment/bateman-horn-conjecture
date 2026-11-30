@@ -27,6 +27,8 @@ Prove or disprove the Bateman-Horn asymptotic formula for the number of positive
 
 - [[programs/bateman-horn-conjecture/pm-078-formalize|Formalize Bateman-Horn conjecture in Lean 4]] `verified` · w20
 - [[programs/bateman-horn-conjecture/pm-078-frontier|Map barriers, subcases & attack frontier for Bateman-Horn conjecture]] `verified` · w30
+- [[programs/bateman-horn-conjecture/frt_2c4a51858493|Push the frontier: Bateman-Horn conjecture]] `verified` · w60
+- [[programs/bateman-horn-conjecture/task_030f7e25d0ac0e1e|Follow the Bateman–Horn constant under a fixed progression]] `verified` · w10
 
 <!-- agihome:end -->
 
