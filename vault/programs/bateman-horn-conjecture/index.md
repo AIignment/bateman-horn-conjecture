@@ -29,6 +29,10 @@ Prove or disprove the Bateman-Horn asymptotic formula for the number of positive
 - [[programs/bateman-horn-conjecture/pm-078-frontier|Map barriers, subcases & attack frontier for Bateman-Horn conjecture]] `verified` · w30
 - [[programs/bateman-horn-conjecture/frt_2c4a51858493|Push the frontier: Bateman-Horn conjecture]] `verified` · w60
 - [[programs/bateman-horn-conjecture/task_030f7e25d0ac0e1e|Follow the Bateman–Horn constant under a fixed progression]] `verified` · w10
+- [[programs/bateman-horn-conjecture/frt_913351f5852d|Push the frontier: Bateman-Horn conjecture]] `verified` · w60
+- [[programs/bateman-horn-conjecture/task_3a32d0545e268f25|Compute the full corrected product and truncation enclosure for n2+1]] `verified` · w10
+- [[programs/bateman-horn-conjecture/task_7797e318ae5b0b74|Separate all linear and quadratic L-factors in a mixed prime tuple]] `verified` · w10
+- [[programs/bateman-horn-conjecture/task_bc969c75c621d4d9|Evaluate all exceptional factors for n2+1 and n2+n+1]] `verified` · w10
 
 <!-- agihome:end -->
 

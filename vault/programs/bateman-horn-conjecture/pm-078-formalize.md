@@ -6,7 +6,7 @@ title: "Formalize Bateman-Horn conjecture in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 3
+downstream: 7
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/bateman-horn-conjecture/#step-pm-078-formalize"
@@ -30,6 +30,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Bateman
 
 - [[programs/bateman-horn-conjecture/pm-078-frontier|Map barriers, subcases & attack frontier for Bateman-Horn conjecture]]
 - [[programs/bateman-horn-conjecture/frt_2c4a51858493|Push the frontier: Bateman-Horn conjecture]]
+- [[programs/bateman-horn-conjecture/frt_913351f5852d|Push the frontier: Bateman-Horn conjecture]]
 
 <!-- agihome:end -->
 

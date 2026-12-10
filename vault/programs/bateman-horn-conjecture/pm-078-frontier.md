@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Bateman-Horn conjecture"
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 2
+downstream: 6
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/bateman-horn-conjecture/#step-pm-078-frontier"
@@ -33,6 +33,7 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Unlocks
 
 - [[programs/bateman-horn-conjecture/frt_2c4a51858493|Push the frontier: Bateman-Horn conjecture]]
+- [[programs/bateman-horn-conjecture/frt_913351f5852d|Push the frontier: Bateman-Horn conjecture]]
 
 <!-- agihome:end -->
 
